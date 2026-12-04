@@ -132,6 +132,13 @@ CLIは成功0、原稿/ファイルエラー1、使い方エラー2で終了し�
 
 依存なしの専用書式実装を主張しているわけではありません。CommonMark 0.31.2を明示的な基底とし、小さな出版意味論を追加しています。未知のMarkdown拡張は有効化せず、HTML・不正なCore記法を黙って削除しません。独立実装やEPUB変換は次の検証対象です。
 
+## 参考資料
+
+- **Atsushi Shimono「デジタル化・国際化環境の中での日本語の未来とW3C/JLreq-d」**（JEPA・APLセミナー、2026年11月30日）
+  - [公式アーカイブ](https://www.jepa.or.jp/sem/20261130/) / [講演録画](https://www.youtube.com/watch?v=d1sW8KMcuI8) / [講演資料（PDF）](https://www.jepa.or.jp/jepa_cms/wp-content/uploads/2026/11/JEPA-20261130.pdf)
+  - [PDF 22〜25ページ](https://www.jepa.or.jp/jepa_cms/wp-content/uploads/2026/11/JEPA-20261130.pdf#page=22)：ルビや、異なる言語が混ざる縦書きの課題。
+  - [PDF 26〜29ページ](https://www.jepa.or.jp/jepa_cms/wp-content/uploads/2026/11/JEPA-20261130.pdf#page=26)：読み手の環境に応じて組み直すリフローと、JLreq-dの対象・編集方針。YomPUBで原稿を固定版面と分けて扱う際の背景資料。
+
 ## English
 
 YomPUB is a tiny, experimental source profile for ordinary reflowable books. A UTF-8 `book.md` plus local images stays readable in a plain text editor. The prototype includes a strict CommonMark-based parser, semantic JSON projection, CLI validator, and local browser reader with Japanese vertical text/ruby and isolated multilingual RTL/LTR runs.
